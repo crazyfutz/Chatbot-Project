@@ -2,7 +2,7 @@ import axios from 'axios'
 import { useEffect, useState } from 'react';
 import { Header } from '../components/Header';
 import './HomePage.css';
-import { formatMoney } from '../utils/Money';
+import { formatMoney } from '../utils/Money.js';
 
 export function HomePage({ cart }) {
     const [products, setProducts] = useState([]);
